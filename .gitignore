@@ -1,0 +1,11 @@
+# Compiled binaries
+tictactoe
+tictactoe_san
+*.o
+*.out
+
+# Editor/OS files
+.DS_Store
+*.swp
+.vscode/
+.idea/
